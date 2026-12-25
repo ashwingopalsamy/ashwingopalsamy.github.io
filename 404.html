@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Page not found</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+(function () {
+  var p = location.pathname, key = "/thirukkural-tamil-dataset/";
+  if (p.indexOf(key) === 0) {
+    location.replace("https://thirukkural.ashwingopalsamy.in/" + p.slice(key.length) + location.search + location.hash);
+  }
+})();
+</script>
+</head>
+<body>
+<p>There is no page at this address. The Thirukkural Tamil dataset site is at
+<a href="https://thirukkural.ashwingopalsamy.in/">https://thirukkural.ashwingopalsamy.in/</a>.</p>
+</body>
+</html>
